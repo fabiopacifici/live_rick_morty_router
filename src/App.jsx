@@ -1,15 +1,20 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom"
 import DefaultLayout from './layouts/DefaultLayout'
 import HomePage from './pages/HomePage'
-function App() {
+import CharactersPage from './pages/CharactersPage'
+import ContactsPage from './pages/ContactsPage'
 
+
+function App() {
 
   return (
     <>
       <BrowserRouter>
         <Routes>
           <Route element={<DefaultLayout />}>
-            <Route path="" element={<HomePage />} />
+            <Route path="/" element={<HomePage />} />
+            <Route path="/characters" element={<CharactersPage />} />
+            <Route path="/contacts" element={<ContactsPage />} />
           </Route>
         </Routes>
       </BrowserRouter>

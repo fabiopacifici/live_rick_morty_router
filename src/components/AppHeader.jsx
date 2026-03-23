@@ -9,7 +9,7 @@ export default function AppHeader(){
 
     <header>
       <nav
-        className="navbar navbar-expand-sm navbar-light bg-light">
+        className="navbar navbar-expand-sm navbar-light bg-white">
         <div className="container">
           <a className="navbar-brand" href="#">Rick & Morty</a>
           <button

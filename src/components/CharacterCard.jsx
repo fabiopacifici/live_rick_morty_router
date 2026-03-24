@@ -1,7 +1,12 @@
-import { Link } from "react-router-dom"
+import { useContext } from "react"
+import GlobalContext from "../contexts/GlobalContext"
 
 
-export default function CharacterCard({character, children}){
+export default function CharacterCard({ character, children }) {
+
+  const { favourites, addFavourite, isFavourite } = useContext(GlobalContext)
+  //console.log(favourites, addFavourite, isFavourite);
+
 
   return (
 
@@ -20,7 +25,7 @@ export default function CharacterCard({character, children}){
           </div>
 
           {children}
-         
+
         </div>
       </div>
     </div>

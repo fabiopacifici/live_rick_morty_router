@@ -15,6 +15,9 @@ export default function CharacterCard({ character, children }) {
         <img src={character.image} className="card-img-top" alt={character.name} />
         <div className="card-body">
           <h3>{character.name}</h3>
+          <button className="btn" onClick={()=> addFavourite(character.id)}>
+            <i className={`bi bi-heart${isFavourite(character.id, favourites) ?'-fill' : ''}`}></i>
+          </button>
           <div>
             status:
             <strong>{character.status}</strong>
